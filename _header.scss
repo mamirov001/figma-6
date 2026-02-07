@@ -1,0 +1,43 @@
+header{
+    display: flex;
+    align-items: center;
+    padding: 8px 135px;
+    gap: 56px;
+    background: #FFF9ED;
+
+    h3{
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FF730D;
+    }
+    h1{
+font-weight: 400;
+font-size: 60px;
+line-height: 66px;
+letter-spacing: 6%;
+
+    }
+    p{
+font-weight: 400;
+font-size: 18px;
+line-height: 30px;
+letter-spacing: 0%;
+
+    }
+    button{
+        padding: 17px 42px;
+        border-radius: 8px;
+        border: none;
+        color: white;
+        background: #FF730D;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+
+    }
+}

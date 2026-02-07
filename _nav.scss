@@ -1,0 +1,20 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 135px;
+    a{
+        font-family: sans-serif;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 20px;
+letter-spacing: 0%;
+text-decoration: none;
+color: #331C18;
+    }
+    .links{
+        display: flex;
+        gap: 40px;
+    }
+}
